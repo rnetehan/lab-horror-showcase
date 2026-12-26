@@ -1,32 +1,40 @@
-# Abandoned Hospital — 3D Survival Horror (Showcase)
+# St. Jude Laboratory — 3D First-Person Survival Horror
 
-> **Note:** This repository is a **public showcase & devlog** for my indie 3D survival horror game. Source code, scripts, and project assets are kept private (Closed Source).
+> **Closed-Source Showcase:** Source code and project files are kept private. You can download and play the compiled Windows build below.
 
-An atmospheric **first-person survival horror** experience inspired by *Outlast*, built with **Godot 4.6 (Forward+)** and featuring a retro **PSX-inspired aesthetic** set inside an abandoned multi-floor hospital and underground laboratory.
+[![Download Windows Build](https://img.shields.io/badge/Download_Game-Windows_(.exe)-e63946?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/rnetehan/lab-horror-showcase/releases/latest/download/KorkuOyunu-Windows.zip)
+
+A **3D first-person survival horror** game built with **Godot 4.6 (Forward+)** set inside the abandoned **St. Jude Laboratory**. Navigate dark containment wings, evade Experiment #404 using stealth and sound discipline, uncover lab logs, and survive the underground bio-fabrication sector.
 
 ---
 
-## Screenshots
+## Playable Download (Windows)
 
-| Underground Lab Corridor | Hospital Basement Hall |
-| :---: | :---: |
-| ![Lab Hall Wide](screenshots/lab_hall_wide.png) | ![Basement Hall](screenshots/b1_hall.png) |
+1. Download [**KorkuOyunu-Windows.zip**](https://github.com/rnetehan/lab-horror-showcase/releases/latest/download/KorkuOyunu-Windows.zip) from the [Releases](https://github.com/rnetehan/lab-horror-showcase/releases) page.
+2. Extract both KorkuOyunu.exe and KorkuOyunu.pck into the same folder.
+3. Run KorkuOyunu.exe.
 
-| Gallery & Containment Corridor | Lab Cutscene Chamber |
+---
+
+## Latest In-Game Screenshots
+
+| Experiment #403 Chamber | Experiment #404 Encounter |
 | :---: | :---: |
-| ![Lab Gallery](screenshots/lab_gallery.png) | ![Lab Booth Cutscene](screenshots/lab_booth_cutscene.png) |
+| ![Experiment 403](screenshots/twist_t04.png) | ![Experiment 404](screenshots/twist_t09.png) |
+
+| Containment Breach | Cryo Vault & Emergency Radio |
+| :---: | :---: |
+| ![Containment Breach](screenshots/twist_t14.png) | ![Emergency Radio](screenshots/twist_end.png) |
 
 ---
 
 ## Key Features
 
-- **Atmospheric PSX-Style 3D Visuals:** Gritty hospital corridors, underground laboratories, dynamic lighting, and occlusion culling built on Godot 4.6 Forward+.
-- **Camcorder Night Vision & Flashlight:** Outlast-inspired visibility mechanics for navigating pitch-black corridors.
-- **Stealth & Survival Movement:** First-person movement with sprint, crouch, jump, and locker hiding mechanics.
-- **3-Slot Inventory & Item Interaction:** Pick up, inspect, use, and drop key items to progress through locked hospital wings.
-- **Journal & Lore System:** Collectible notes and documents with a dedicated journal UI.
-- **Save/Load & Multi-Language Support:** Persistent SaveSystem, AudioManager, and LanguageManager architecture.
-- **AI Enemy Encounters:** Patrolling and chasing hospital/lab entities with scripted cutscene moments.
+- **Atmospheric 3D Laboratory Environment:** Multi-floor secret laboratory with dynamic lighting, emergency alarms, and retro-inspired textures built on Godot 4.6 Forward+.
+- **Sound & Light Stealth Mechanics:** Experiment #404 reacts to flashlight beams, running footsteps, and door noises — crouch, turn off your light, and hide in lockers to survive.
+- **Night Vision & Flashlight:** Battery-managed flashlight and night vision modes for pitch-black laboratory corridors.
+- **3-Slot Inventory & Interactive Objectives:** Scavenge keycards, USB drives, cassette tapes, crowbars, and bio-lab components to progress through story missions.
+- **Journal, Save/Load & Bilingual Support:** Full **Turkish & English** localization (LanguageManager), persistent SaveSystem, and customizable controls/settings.
 
 ---
 
@@ -36,22 +44,19 @@ An atmospheric **first-person survival horror** experience inspired by *Outlast*
 | :--- | :--- |
 | Move | W A S D / Arrow Keys |
 | Sprint / Crouch | Shift / C or Ctrl |
-| Interact | E |
+| Interact / Hide | E |
 | Flashlight | F |
 | Night Vision | N / Right Click |
-| Inventory Slots | 1 2 3 (Q Drop / Left Click Use) |
-| Journal / Pause | Tab / Esc or P |
+| Inventory Slots | 1 2 3 / Mouse Wheel (Q Drop / Left Click Use) |
+| Inventory & Notes / Pause | Tab / Esc or P |
 
 ---
 
 ## Tech Stack
 - **Engine:** Godot 4.6 (Forward+ Renderer)
 - **Language:** GDScript
-- **Architecture:** Modular autoload managers (SaveSystem, AudioManager, LanguageManager)
 
 ---
 
 ### Türkçe Özet
-Godot 4.6 ile geliştirilen, *Outlast* tarzı birinci şahıs hayatta kalma korku oyununun vitrin reposudur. Kaynak kodları kapalıdır; bu repo yalnızca oyun tanıtımı, özellikler ve oyun içi ekran görüntülerini içerir.
-
-*Interested in collaborating or hiring me for Godot 4 game development? Reach out via my GitHub profile or Upwork!*
+Godot 4.6 ile geliştirilmiş, **St. Jude Laboratuvarı**'nda geçen birinci şahıs 3D hayatta kalma korku oyunudur. Kaynak kodları kapalıdır; yukarıdaki indirme bağlantısından oyunun Windows (.exe) sürümünü indirip doğrudan oynayabilirsiniz.
