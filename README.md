@@ -16,15 +16,14 @@ A **3D first-person survival horror** game built with **Godot 4.6 (Forward+)** s
 
 ---
 
-## Latest In-Game Screenshots
+## In-Game Screenshots
 
-| Experiment #403 Chamber | Experiment #404 Encounter |
-| :---: | :---: |
-| ![Experiment 403](screenshots/twist_t04.png) | ![Experiment 404](screenshots/twist_t09.png) |
+### Door Breach Encounter
+![Door Breach](screenshots/door_breach.png)
 
-| Containment Breach | Cryo Vault & Emergency Radio |
+| Hiding in Locker — Experiment #404 Outside | Professor Hanry Encounter |
 | :---: | :---: |
-| ![Containment Breach](screenshots/twist_t14.png) | ![Emergency Radio](screenshots/twist_end.png) |
+| ![Locker Stealth](screenshots/locker_stealth.png) | ![Professor Scene](screenshots/professor_scene.png) |
 
 ---
 
